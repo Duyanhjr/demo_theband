@@ -1,0 +1,581 @@
+/* Reset CSS */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Common */
+
+html {
+    font-family: "Segoe UI", Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+.text-white {
+    color: #fff !important;
+}
+
+.row {
+    margin-left: -8px;
+    margin-right: -8px;
+}
+
+.col {
+    /* float: left; */
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.col-full {
+    width: 100%;
+}
+
+.col-half {
+    width: 50%;
+}
+
+.col-third {
+    width: 33.33333%;
+}
+
+.btn {
+    font-size: 15px;
+    display: inline-block;
+    margin-top: 18px;
+    text-decoration: none;
+    color: #fff;
+    padding: 8px 16px;
+    background-color: #000;
+    border: none;
+}
+
+.btn:hover {
+    color: #000;
+    background-color: rgba(0, 0, 0, 0.40);
+    cursor: pointer;
+}
+
+/* 
+1. Vị trí
+2. Kích thước
+3. Màu sắc
+4. Kiểu dáng (kiểu chữ, hình tròn, vuông)
+*/
+
+/* Main */
+
+#header {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    justify-content: space-between;
+    height: 46px;
+    background-color: #000;
+    box-shadow:
+        0 2px 5px 0 rgba(0, 0, 0, 0.16),
+        0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    z-index: 1;
+}
+
+/* ---------------------- */
+
+#nav,
+.subnav {
+    list-style: none;
+}
+
+#nav>li {
+    display: inline-block;
+}
+
+#nav li {
+    position: relative;
+}
+
+/* ------------------------ */
+
+#nav>li>a {
+    color: #fff;
+    padding: 0 24px;
+    line-height: 46px;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+/* ------------------------- */
+
+#nav li a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+#nav li:hover .subnav {
+    display: block;
+}
+
+#nav>li:hover>a,
+#nav .subnav li:hover a {
+    background-color: #ccc;
+    color: #000;
+}
+
+/* ------------------------- */
+
+#nav .subnav {
+    display: none;
+    min-width: 160px;
+    top: 100%;
+    left: 0;
+    position: absolute;
+    background-color: #fff;
+    box-shadow:
+        0 4px 10px 0 rgba(0, 0, 0, 0.2),
+        0 4px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/* ------------------------- */
+
+#nav .subnav a {
+    position: relative;
+    color: #000;
+    display: inline-block;
+    width: 100%;
+    padding: 8px 16px;
+    line-height: 22px;
+    font-size: 15px;
+}
+
+/* ------------------------- */
+
+.nav-icon-sort {
+    color: #fff;
+    position: absolute;
+    padding-left: 6px;
+    font-size: 14px;
+    top: 12px;
+}
+
+#nav>li:hover>a .nav-icon-sort {
+    color: #000;
+}
+
+/* ---------------------------- */
+
+#header .search-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    float: right;
+    padding: 12px 24px;
+}
+
+#header .nav-icon-search {
+    color: #fff;
+    font-size: 14px;
+}
+
+#header .search-btn:hover {
+    background-color: #f44336;
+    cursor: pointer;
+}
+
+/* ------------------------------*/
+
+#slider {
+    margin-top: 46px;
+    padding-top: 50%;
+    background: url('/assets/img/slider/chicago.jpg') top center / cover no-repeat;
+    position: relative;
+}
+
+#slider .text-content {
+    position: absolute;
+    bottom: 47px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    text-align: center;
+}
+
+#slider .text-heading {
+    font-weight: 500;
+    font-size: 24px;
+}
+
+#slider .text-des {
+    font-weight: 700;
+    font-size: 15px;
+    margin-top: 25px;
+}
+
+
+
+/* About */
+#content .content-section {
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 64px 0;
+}
+
+#content .heading-section {
+    font-size: 30px;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 5px;
+}
+
+#content .sub-heading-section {
+    font-size: 15px;
+    text-align: center;
+    margin-top: 25px;
+    font-style: italic;
+    opacity: 0.6;
+}
+
+#content .about-text {
+    font-size: 15px;
+    margin-top: 20px;
+    text-align: justify;
+    line-height: 1.4;
+}
+
+#content .member-list {
+    margin-top: 48px;
+    padding: 20px 0 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#content .member-name {
+    font-size: 15px;
+    text-align: center;
+}
+
+#content .member-img {
+    width: 154px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+/* Tour date */
+
+.tour-section {
+    background-color: #000;
+}
+
+.ticket-list {
+    background-color: #fff;
+    margin: 30px 0;
+    line-height: 1.5;
+    list-style: none;
+}
+
+.ticket-list .ticket-item {
+    font-size: 15px;
+    height: 40px;
+    display: block;
+    align-items: center;
+    color: #757575;
+    padding: 8px 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.ticket-list .sold-out {
+    color: #fff;
+    background-color: #f44336;
+    padding: 4px 8px;
+    margin-left: 16px;
+}
+
+.ticket-list .quantity {
+    float: right;
+    width: 24px;
+    height: 24px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 24px;
+}
+
+/* Place */
+
+.place-list {
+    margin: 32px 0 48px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.place-item {
+    width: 32.13333%;
+}
+
+.place-img {
+    width: 100%;
+    display: block;
+}
+
+.place-img:hover {
+    opacity: 0.6;
+}
+
+.place-info {
+    position: relative;
+    background-color: #fff;
+    padding: 14px 18px 20px;
+}
+
+.place-heading {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.place-time {
+    font-size: 15px;
+    margin-top: 20px;
+    color: #757575;
+}
+
+.place-des {
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+/* Contact */
+
+.contact-content {
+    margin-top: 48px;
+    margin-bottom: 48px;
+    display: flex;
+}
+
+.contact-info {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.contact-icon {
+    width: 30px;
+}
+
+.contact-form {
+    font-size: 15px;
+}
+
+.contact-info-user {
+    display: flex;
+}
+
+.form-control {
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 100%;
+    font-size: 15px;
+}
+
+.col.col-full .form-control {
+    margin-top: 10px;
+}
+
+.form-submit {
+    float: right;
+}
+
+/* ------------------------------ */
+
+.map-section img {
+    display: block;
+    width: 100%;
+    filter: grayscale(50%);
+}
+
+/* ------------------------------ */
+
+#footer {
+    padding: 64px 16px;
+    text-align: center;
+    background-color: #F1F1F1;
+}
+
+#footer .socials-list {
+    font-size: 24px;
+}
+
+#footer .socials-list a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+#footer .socials-list a:hover {
+    color: rgba(0, 0, 0, 0.4);
+    cursor: default;
+}
+
+#footer .copyright {
+    margin: 15px 0;
+}
+
+#footer .copyright,
+#footer .copyright a {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+#footer .copyright a:hover {
+    color: rgba(0, 0, 0, 0.4);
+}
+
+/* ------------------------------ */
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.4);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.open {
+    display: flex;
+}
+
+.modal-container {
+    width: 900px;
+    max-width: calc(100% - 32px);
+    background-color: #fff;
+    position: relative;
+    animation: 0.4s ease-out 0s slideDown;
+}
+
+@keyframes slideDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-150px);
+        /* Bắt đầu từ trên, cách 100px so với vị trí ban đầu */
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+        /* Kết thúc tại vị trí ban đầu */
+    }
+}
+
+.modal-close {
+    position: absolute;
+    right: 0;
+    top: 0;
+    color: #fff;
+    font-size: 20px;
+    padding: 16px;
+    opacity: 0.7;
+}
+
+.modal-close:hover {
+    opacity: 1;
+    background-color: #ff0000;
+    cursor: pointer;
+}
+
+.modal-heading {
+    background-color: #009688;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: #fff;
+}
+
+.modal-heading span {
+    letter-spacing: 3px;
+}
+
+.modal-suitcase {
+    margin-right: 18px;
+}
+
+.modal-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-label {
+    font-size: 15px;
+}
+
+.modal-cart {
+    font-size: 14px;
+}
+
+.modal-input {
+    margin: 8px 0 18px;
+    padding: 10px 0 10px 8px;
+    font-size: 15px;
+    outline: none;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.modal-input:focus {
+    border: 1px solid #009688;
+}
+
+.modal-user {
+    font-size: 14px;
+}
+
+.modal-pay-btn {
+    border: none;
+    padding: 18px 0;
+    color: #fff;
+    background-color: #009688;
+}
+
+.modal-pay-btn:hover {
+    background-color: rgb(0, 190, 175);
+    cursor: pointer;
+}
+
+.modal-check {
+    margin-left: 6px;
+}
+
+.modal-footer {
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal-close-btn {
+    padding: 10px 16px;
+    border: none;
+    color: #fff;
+    background-color: #f44336;
+}
+
+.modal-close-btn:hover {
+    cursor: pointer;
+    background-color: #ff0000;
+}
+
+.modal-help {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
+
+.modal-help-link {
+    color: rgb(0, 190, 175);
+}
